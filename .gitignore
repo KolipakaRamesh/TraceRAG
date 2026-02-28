@@ -1,0 +1,44 @@
+# Runtime data — never commit
+storage/faiss_index/
+storage/metadata/
+logging_config/query_log.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# Scratch / diagnostic scripts
+test_*.py
+check_*.py
