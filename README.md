@@ -9,6 +9,7 @@
 [![FAISS](https://img.shields.io/badge/FAISS-044F88?style=for-the-badge&logo=facebook)](https://github.com/facebookresearch/faiss)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![LangSmith](https://img.shields.io/badge/LangSmith-Tracing-orange?style=for-the-badge)](https://smith.langchain.com/)
+[![gitcgr](https://gitcgr.com/badge/KolipakaRamesh/TraceRAG.svg)](https://gitcgr.com/KolipakaRamesh/TraceRAG)
 
 </div>
 
